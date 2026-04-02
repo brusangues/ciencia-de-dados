@@ -1,0 +1,3 @@
+conda create -n cat python=3.11
+conda activate cat
+pip install -r requirements.txt

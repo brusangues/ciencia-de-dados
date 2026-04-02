@@ -1,0 +1,13 @@
+joblib
+pandas
+tqdm
+scikit-learn
+matplotlib
+scipy
+statsmodels
+jupyter
+catboost
+optuna
+shap
+plotly<=5.0
+torch
